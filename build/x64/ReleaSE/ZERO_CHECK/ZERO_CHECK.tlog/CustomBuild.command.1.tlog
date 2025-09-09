@@ -1,0 +1,10 @@
+^C:\USERS\RICHARD\DESKTOP\TESTCPPPROJECT\BUILD\CMAKEFILES\E3E8E5D7625394BBA29CCB985288C532\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Richard/Desktop/testCppProject -BC:/Users/Richard/Desktop/testCppProject/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Richard/Desktop/testCppProject/build/serial_cross_platform.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
